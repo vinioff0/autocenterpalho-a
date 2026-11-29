@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página não encontrada | AutoCenter Palhoça</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --preto: #080808; --vermelho: #E50914; --vermelho-luz: #FF2028; --cinza: #A1A1A1; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 40px 20px;
+      background: radial-gradient(70% 60% at 80% 100%, rgba(229,9,20,.16), transparent 60%), var(--preto);
+      color: var(--cinza); font: 400 16px/1.6 "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 640px; }
+    .codigo { font: 800 clamp(96px, 26vw, 200px)/.85 "Sora", system-ui, sans-serif; color: #fff; letter-spacing: -0.05em; margin: 0; }
+    .codigo span { color: var(--vermelho-luz); }
+    h1 { margin: 24px 0 12px; font: 800 clamp(26px, 5vw, 40px)/1.1 "Sora", system-ui, sans-serif; color: #fff; text-transform: uppercase; letter-spacing: -0.02em; }
+    .traco { display: block; width: 72px; height: 3px; background: var(--vermelho); margin-top: 28px; }
+    p { max-width: 44ch; }
+    .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    a.btn {
+      display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 26px; border-radius: 3px;
+      font: 600 13px/1 "Inter", system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #fff; text-decoration: none;
+      background: var(--vermelho); border: 1px solid var(--vermelho); transition: background-color .3s;
+    }
+    a.btn:hover { background: var(--vermelho-luz); }
+    a.btn--contorno { background: transparent; border-color: rgba(255,255,255,.25); }
+    a.btn--contorno:hover { background: rgba(255,255,255,.08); }
+    a:focus-visible { outline: 2px solid var(--vermelho-luz); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="codigo" aria-hidden="true">4<span>0</span>4</p>
+    <span class="traco" aria-hidden="true"></span>
+    <h1>Esta página saiu da pista.</h1>
+    <p>O endereço que você acessou não existe ou foi movido. Volte para o início e conheça os serviços do AutoCenter Palhoça.</p>
+    <div class="acoes">
+      <a class="btn" href="/">Voltar ao início</a>
+      <a class="btn btn--contorno" href="/#servicos">Ver serviços</a>
+    </div>
+  </main>
+</body>
+</html>
